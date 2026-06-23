@@ -1,0 +1,11 @@
+networkx
+matplotlib
+pandas
+openai
+neo4j
+noderag
+langchain
+chromadb
+faiss-cpu
+scikit-learn
+python-dotenv
